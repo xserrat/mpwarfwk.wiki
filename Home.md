@@ -3,7 +3,7 @@
 To enjoy all the functionalities of the development environment we must create 
 two virtualhosts as follow:
 
-Development Environment:
+* Development Environment:
 
 ```zsh
 
@@ -20,7 +20,7 @@ Development Environment:
 
 ```
 
-Production Environment:
+* Production Environment:
 
 ```zsh
 
